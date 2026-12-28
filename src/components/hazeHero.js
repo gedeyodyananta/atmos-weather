@@ -53,22 +53,18 @@ export function createHazeHero({ onOpenAirgram } = {}) {
 
     const head = el("div", "haze-hero__head");
     const heading = el("div", "haze-hero__heading");
-    heading.append(
-      el("p", "haze-hero__eyebrow", t("haze.eyebrow")),
-      el("h2", "haze-hero__title", t("haze.title"))
-    );
-    heading.querySelector("h2").id = "haze-title";
+    const title = el("h2", "haze-hero__title", t("haze.title"));
+    title.id = "haze-title";
+    heading.append(title);
 
-    const stamp = view.airQuality?.timestamp
-      ? t("haze.updated", { time: formatClock(view.airQuality.timestamp) })
-      : "";
-    const tools = el("div", "haze-hero__tools");
-    tools.append(el("p", "haze-hero__stamp", stamp));
+    if (view.airQuality?.timestamp) {
+      const stamp = t("haze.updated", { time: formatClock(view.airQuality.timestamp) });
+      heading.append(el("p", "haze-hero__stamp", stamp));
+    }
     const airgramButton = el("button", "button button--small haze-hero__card-button", t("airgram.open"));
     airgramButton.type = "button";
     airgramButton.addEventListener("click", () => onOpenAirgram?.());
-    tools.append(airgramButton);
-    head.append(heading, tools);
+    head.append(heading, airgramButton);
     element.append(head);
 
     if (!category) {

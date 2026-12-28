@@ -21,7 +21,7 @@ export const en = Object.freeze({
   "footer.weatherData": "Weather data: ",
   "footer.license": "CC BY 4.0",
 
-  "status.updated": "Updated {time}{zone}",
+  "status.updated": "Weather updated {time}{zone}",
   "status.refreshing": "Refreshing…",
   "status.refresh": "Refresh",
   "status.live": "LIVE",
@@ -113,11 +113,10 @@ export const en = Object.freeze({
   "aqi.desc.very_unhealthy": "Air is risky; limit time outdoors.",
   "aqi.desc.hazardous": "Air quality is hazardous; avoid outdoor activity.",
 
-  "haze.eyebrow": "HAZE STATUS",
   "haze.title": "Haze Status",
   "haze.aqi": "AQI",
   "haze.pm25": "PM2.5",
-  "haze.updated": "Updated {time}",
+  "haze.updated": "Air quality updated {time}",
   "haze.loading": "Loading air quality…",
   "haze.unavailable": "Air quality data is not available for this location.",
   "haze.scaleNote": "US AQI · PM2.5 µg/m³",
