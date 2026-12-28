@@ -24,7 +24,7 @@ export const id = Object.freeze({
   "footer.weatherData": "Data cuaca: ",
   "footer.license": "CC BY 4.0",
 
-  "status.updated": "Diperbarui {time}{zone}",
+  "status.updated": "Cuaca diperbarui {time}{zone}",
   "status.refreshing": "Memperbarui…",
   "status.refresh": "Perbarui",
   "status.live": "LIVE",
@@ -116,11 +116,10 @@ export const id = Object.freeze({
   "aqi.desc.very_unhealthy": "Udara berisiko; batasi aktivitas di luar ruang.",
   "aqi.desc.hazardous": "Kualitas udara berbahaya; hindari aktivitas di luar ruang.",
 
-  "haze.eyebrow": "STATUS KABUT ASAP",
   "haze.title": "Status Kabut Asap",
   "haze.aqi": "AQI",
   "haze.pm25": "PM2.5",
-  "haze.updated": "Diperbarui {time}",
+  "haze.updated": "Kualitas udara diperbarui {time}",
   "haze.loading": "Memuat data kualitas udara…",
   "haze.unavailable": "Data kualitas udara tidak tersedia untuk lokasi ini.",
   "haze.scaleNote": "US AQI · PM2.5 µg/m³",
