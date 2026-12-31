@@ -130,10 +130,11 @@ Repositori ini diverifikasi secara lokal dengan Node.js **24.14.1** dan npm **11
 
 ## Instalasi & Pengembangan Lokal
 
-### 1. Masuk ke direktori proyek
+### 1. Clone repository
 
 ```bash
-cd atmos
+git clone https://github.com/gedeyodyananta/atmos-weather.git
+cd atmos-weather
 ```
 
 ### 2. Pasang dependency
