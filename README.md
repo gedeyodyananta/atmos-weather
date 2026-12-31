@@ -130,10 +130,11 @@ The repository was verified locally with Node.js **24.14.1** and npm **11.11.0**
 
 ## Installation & Local Development
 
-### 1. Enter the project directory
+### 1. Clone the repository
 
 ```bash
-cd atmos
+git clone https://github.com/gedeyodyananta/atmos-weather.git
+cd atmos-weather
 ```
 
 ### 2. Install dependencies
